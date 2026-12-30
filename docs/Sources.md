@@ -8,12 +8,12 @@ Actueel Hoogtebestand Nederland, AHN4, 2020–2022 national acquisition cycle, b
 
 - [Programme](https://www.ahn.nl/ahn-4) and [products](https://www.ahn.nl/producten)
 - [Product XML](https://basisdata.nl/hwh-ahn/ahn4/02b_DTM_5m/M5_AHN4_2020.xml), archived as metadata.xml. It identifies EPSG 28992 and 5709 and carries the Public Domain Mark. [TU Delft tile catalogue](https://geotiles.citg.tudelft.nl/tiles/html/04FN2.html) lists AHN4 as CC0. Credit AHN4 for provenance. The 2020 series record and national product definition establish the datum. Individual TIFFs can report only a local RD New horizontal name. No geoid conversion was applied.
-- Source files use https://basisdata.nl/hwh-ahn/ahn4/02b_DTM_5m/M5_04FN2.zip with the sheet ID substituted. Fetch uses the redirected object store. The archived GeoTiles JavaScript contains the index, including alternate sheet identifiers. It is a lookup aid only. Keep the catalogue outside any public distribution.
+- Source files use https://basisdata.nl/hwh-ahn/ahn4/02b_DTM_5m/M5_04FN2.zip with the sheet ID substituted. Fetch uses the redirected object store. The release uses the list of downloaded sheets in check.csv.
 - Original terrain archives occupy 4,425,250,488 bytes. Allow at least 20 GB free for an independent rebuild including the geodatabase and intermediates.
 
 ## National mask, islands and water
 
-Statistics Netherlands (CBS), [Nieuw Bestand Bodemgebruik 2022 v1](https://geodata.cbs.nl/files/Bodemgebruik/NBBG2022/), publicatiebestand File Geodatabase. The local product.pdf documents class definitions. This edition covers the country in RD New. This project derives a new grid, water polygons, coastline and terrain classes. CBS did not endorse the derivative. Retain the citation and identify alterations under the [CBS reuse terms](https://www.cbs.nl/en-gb/over-ons/website/copyright), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) unless separately stated. Water classes describe land use at the source mapping scale. Small channels, marinas and mixed-use polygons may differ from an instantaneous shoreline.
+Statistics Netherlands (CBS), [Nieuw Bestand Bodemgebruik 2022 v1](https://geodata.cbs.nl/files/Bodemgebruik/NBBG2022/), publicatiebestand File Geodatabase. The CBS directory provides the product description and class definitions. This edition covers the country in RD New. This project derives a new grid, water polygons, coastline and terrain classes. CBS did not endorse the derivative. Retain the citation and identify alterations under the [CBS reuse terms](https://www.cbs.nl/en-gb/over-ons/website/copyright), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) unless separately stated. Water classes describe land use at the source mapping scale. Small channels, marinas and mixed-use polygons may differ from an instantaneous shoreline.
 
 ## Locator and external check
 

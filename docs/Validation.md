@@ -48,7 +48,7 @@ The display land uses a smoothed 45% land contour. The water overlay selects cha
 
 The saved File Geodatabase was read back in audit.py. All seven nested polygons pass the containment test after coordinate quantisation. A 3 cm inward tolerance on each parent prevents round-off slivers. This tolerance is about 0.00004 mm on the page. See visible.csv for the cumulative area remaining after excluding the display water layer.
 
-The visible below-zero footprint is 8,908.27 km², 554.95 km² larger than the measured negative area. Majority assignment and smoothing can fill unobserved gaps, cover narrow raised edges and combine adjacent polders. At the deep end only 18.78 of the measured 25.56 km² remain visible below −6 m. Never digitise these sheets to estimate area. The smaller isolated hollows are particularly sensitive to this scale.
+The generalised below-zero footprint after the Water layer and before the missing-observation overlay is 8,908.27 km², 554.95 km² larger than the measured negative area. Majority assignment and smoothing can fill unobserved gaps, cover narrow raised edges and combine adjacent polders. At the deep end only 18.78 of the measured 25.56 km² remain in that display geometry below −6 m. Never digitise these sheets to estimate area. The smaller isolated hollows are particularly sensitive to this scale.
 
 The frequency table includes 12,387 observations below −7 m, equivalent to 0.310 km². Even treating all those observations as errors would change the displayed proportion by less than 0.001 percentage point. This is a sensitivity check. The observations were retained. The largest seam median occurs on sheet 03HZ2, which contributes only 397 land cells. Small overlaps and steep banks warrant caution at local scale.
 

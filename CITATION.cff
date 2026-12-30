@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please credit the cartographer and the source datasets described in docs/Sources.md."
+title: "Below Zero: The Netherlands"
+authors:
+  - family-names: "van Enter"
+    given-names: "Melanie"
+version: 1.0.0
+repository-code: "https://github.com/mvanenter/Below-Zero"

@@ -2,17 +2,19 @@
 
 **The Netherlands · Elevation relative to Normaal Amsterdams Peil**
 
+[A2 print PDF](https://github.com/mvanenter/Below-Zero/releases/download/v1.0.0/Below-Zero-A2.pdf) · [300 dpi PNG](https://github.com/mvanenter/Below-Zero/releases/download/v1.0.0/Below-Zero-300dpi.png) · [Editable ArcGIS project](https://github.com/mvanenter/Below-Zero/releases/download/v1.0.0/Below-Zero-ArcGIS-Pro.zip) · [All v1.0.0 assets](https://github.com/mvanenter/Below-Zero/releases/tag/v1.0.0)
+
 ![National elevation poster](preview/Below-Zero.png)
 
 Melanie van Enter · Cartography & Spatial Analysis
 
 The 5 m AHN4 analysis found **26.2%** of measured land in the European Netherlands below NAP. The calculation excludes open water and missing observations. Valid terrain covers 94.94% of the CBS land mask. Negative elevation alone does not predict flooding.
 
-[Methods and validation](docs/Validation.md) · [Sources and attribution](docs/Sources.md) · [Final map technique](docs/Finishing.md)
+[Methods and validation](docs/Validation.md) · [Sources and attribution](docs/Sources.md) · [ArcGIS Pro tutorial](docs/Tutorial.md) · [Export instructions](docs/Finishing.md) · [Reproducibility limits](docs/Limitations.md) · [Print verification](docs/Print-check.md)
 
 ## Cartography
 
-The final ArcGIS Pro Basic layout uses nested cuts, five overlapping inner shadow strips, light edges and a maximum 1.5 mm recess. Cool grey-blue indicates inland water. Warm grey indicates unobserved land. The editable display geometry is independent of the analytical counts. The 420 × 594 mm layout exports directly to PDF and PNG without external finishing.
+The final ArcGIS Pro Basic layout uses nested cuts, five overlapping inner shadow strips, light edges and a maximum 1.5 mm recess. Cool grey-blue indicates inland water. Warm grey indicates unobserved land. The editable display geometry is independent of the analytical counts. ArcGIS Pro exports the layered PDF and PNG directly. The separate print master embeds the approved PNG losslessly at A2 size.
 
 ## Reproduce the project
 
