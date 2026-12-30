@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.lock
+*.gdb/
+*.tif*
+*.aprx
+*.lyrx
+*.zip
+*.log
+*.pdf
+*.part
+*.npy
+*.pkl
+.env
+*.png
+!preview/Below-Zero.png
